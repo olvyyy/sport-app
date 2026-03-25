@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+  <title>OpenLayers</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f6e3ba;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background-color: #f6e3ba;
+    }
+
+    .navbar-brand {
+      color: black;
+      /* Hitam */
+      font-weight: bold;
+      /* Membuat teks menjadi tebal */
+    }
+
+    /* Mengubah warna teks pada navbar menjadi hitam */
+    .navbar-light .navbar-nav .nav-link {
+      color: black;
+      /* Hitam */
+      font-weight: bold;
+      /* Membuat teks menjadi tebal */
+      text-decoration: none;
+      /* Menghapus garis bawah default */
+      padding-bottom: 5px;
+      /* Memberikan ruang untuk garis bawah */
+    }
+
+    .navbar-nav .nav-link.active {
+      position: relative;
+      /* Mengatur posisi untuk garis bawah */
+      color: #000;
+      /* Warna teks aktif */
+    }
+
+    .navbar-nav .nav-link.active::after {
+      content: "";
+      /* Membuat elemen pseudo */
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      /* Ketebalan garis */
+      background-color: #a24b4b;
+      /* Warna garis */
+      width: 100%;
+      /* Panjang garis */
+    }
+
+    .navbar-brand img {
+      margin-right: 1px;
+      /* Jarak antara gambar dan teks */
+    }
+
+    /* HALAMAN HOME */
+    h1 {
+      display: flex;
+      justify-content: center;
+      /* Memusatkan secara horizontal */
+      align-items: center;
+      /* Memusatkan secara vertikal */
+      height: 20vh;
+      /* Menetapkan tinggi relatif */
+      margin: 0;
+      flex-direction: column;
+      /* Menyusun elemen secara vertikal */
+      text-align: center;
+    }
+
+    /* Menata headline (SELAMAT DATANG DI WEBSITE) */
+    .headline-home {
+      font-family: "Roboto", sans-serif;
+      font-size: 3.2rem;
+      font-weight: bold;
+      text-align: left;
+      color: #1a1a1a;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      line-height: 1.2;
+      margin: 0;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Menata deskripsi agar berada di bawah kiri */
+    .description-home {
+      text-align: left;
+      /* Mengatur teks ke kiri */
+      font-family: "Arial", sans-serif;
+      font-size: 1.25rem;
+      color: #1a1a1a;
+      max-width: 800px;
+      /* Membatasi lebar teks */
+      margin-top: 70px;
+      /* Memberikan jarak dari headline */
+      margin-left: 15px;
+    }
+
+    /* menata button */
+    .button {
+      display: inline-block;
+      /* Membuat tombol menjadi elemen blok di dalam baris */
+      text-align: center;
+      /* Memusatkan teks di dalam tombol */
+      font-family: "Roboto", sans-serif;
+      font-size: 1.2rem;
+      /* Ukuran font tombol */
+      font-weight: bold;
+      /* Membuat teks menjadi tebal */
+      color: white;
+      /* Warna teks */
+      background-color: #8b3c3c;
+      /* Warna latar belakang tombol */
+      padding: 10px 20px;
+      /* Memberikan ruang di dalam tombol */
+      border: none;
+      /* Menghapus garis tepi */
+      border-radius: 9px;
+      /* Membuat sudut tombol menjadi melengkung */
+      text-decoration: none;
+      /* Menghapus garis bawah pada teks (untuk link) */
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+      /* Memberikan efek bayangan */
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      /* Animasi saat tombol di-hover */
+      margin-left: 15px;
+    }
+
+    /* Efek saat tombol di-hover */
+    .button:hover {
+      background-color: #ffffff;
+      /* Warna tombol saat di-hover */
+      transform: scale(1.05);
+      /* Sedikit memperbesar tombol */
+      color: #8b3c3c;
+      /* Warna teks saat tombol di-hover */
+    }
+
+    /* gambar */
+    .home-image {
+      position: absolute;
+      /* Menetapkan posisi absolut */
+      top: 130px;
+      /* Jarak dari bawah */
+      left: 770px;
+      width: 400px;
+      /* Ukuran gambar */
+      z-index: 9999;
+      /* Menempatkan gambar di atas elemen lain jika diperlukan */
+      transform: none;
+    }
+
+    /* HALAMAN REKOMENDASI */
+    .headline-rekomendasi {
+      font-family: "Roboto", sans-serif;
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: left;
+      color: #1a1a1a;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      line-height: 1.2;
+      margin: 0;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+      margin-left: 20px;
+      margin-top: 55px;
+    }
+
+    .description-rekomendasi1,
+    .description-rekomendasi2 {
+      text-align: center;
+      font-family: "Arial", sans-serif;
+      font-size: 1.25rem;
+      color: #1a1a1a;
+      max-width: 1300px;
+      margin-top: 5px;
+      margin-bottom: 5px;
+      margin-left: 2 5px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      padding: 20px;
+      max-width: 95%;
+      margin: 0 auto;
+      text-align: center;
+      border-radius: 250px;
+    }
+
+    .card:hover {
+      background-color: #8b3c3c;
+      transform: scale(1.05);
+      color: #ffffff;
+    }
+
+    .img-card {
+      padding: 5px;
+      max-width: 80%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 10px;
+    }
+
+    /* Container untuk Owl Carousel */
+    .container-carousel {
+      width: 100%;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    .owl-carousel {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto;
+    }
+
+    .owl-carousel .item {
+      margin: 3px;
+    }
+
+    .owl-carousel .card {
+      margin: 1px;
+      width: 220px;
+      max-width: 300px;
+      text-align: center;
+      border-radius: 20px;
+    }
+
+    /* HALAMAN MAPS */
+    #map {
+      width: 55% !important;
+      height: 64% !important;
+      margin-top: 1408px;
+    }
+
+    .container {
+      width: 79%;
+      height: 550px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ol-popup {
+      position: absolute;
+      background-color: white;
+      padding: 10px;
+      border: 1px solid black;
+    }
+
+    .ol-popup-closer {
+      float: right;
+      font-size: 14px;
+      text-decoration: none;
+      color: black;
+    }
+
+    .ol-popup-closer:hover {
+      color: red;
+    }
+
+    .overlay-container {
+      padding: 10px;
+      margin-top: 2px !important;
+      position: relative !important;
+      width: 30%;
+      margin-left: 440px;
+    }
+
+    .headline-map {
+      font-family: "Roboto", sans-serif;
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: left;
+      color: #1a1a1a;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      line-height: 1.2;
+      margin-top: 5px;
+      /* Mengurangi margin atas */
+      margin-bottom: 5px;
+      /* Mengurangi margin bawah */
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+      margin-left: 30px;
+    }
+
+    .description-map1,
+    .description-map2 {
+      text-align: center;
+      /* Mengatur teks ke tengah */
+      font-family: "Arial", sans-serif;
+      font-size: 1.25rem;
+      color: #1a1a1a;
+      max-width: 1300px;
+      /* Membatasi lebar teks */
+      margin-top: 5px;
+      /* Mengurangi margin atas */
+      margin-bottom: 5px;
+      /* Mengurangi margin bawah */
+    }
+
+    /* FOOTER */
+    #footer {
+      background-color: #a24b4b;
+      /* Latar belakang footer */
+      color: white;
+      /* Warna teks */
+      padding: 20px 0;
+      /* Memberikan padding pada footer */
+      margin-top: 50px;
+    }
+
+    #footer p {
+      margin: 0;
+      /* Menghilangkan margin pada paragraf */
+      font-size: 1rem;
+      /* Ukuran font untuk hak cipta */
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="icon/logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+        Sport-GIS</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="rekomendasi.html">Rekomendasi</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="map.html">Map</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Tampilan Home -->
+  <h1 class="headline-home">
+    SELAMAT DATANG <br> DI WEBSITE
+  </h1>
+  <p class="description-home">
+    Olahraga adalah suatu bentuk fisik yang terencana dan terstruktur yang melibatkan gerakan tubuh berulang-ulang dan
+    ditujukan untuk meningkatkan kebugaran jasmani. Terdapat beragam manfaat olahraga yang dapat dirasakan, baik dalam
+    jangka pendek maupun jangka panjang.
+  </p>
+  <a href="/map" class="button">
+    SLIDE NOW
+  </a>
+  <img src="icon/home.png" alt="home" width="200" class="home-image">
+
+
+  <!-- Tampilan Rekomendasi -->
+  <div class="text-center">
+    <h1 class="headline-rekomendasi">
+      Populer Location
+    </h1>
+    <p class="description-rekomendasi1">"Ingin Memulai Olahraga? Kami Memiliki Rekomendasi untuk Anda!"</p>
+    <p class="description-rekomendasi2">Cek rekomendasi olahraga yang cocok untuk segala usia dan tingkat kebugaran</p>
+  </div>
+
+  <!-- Menandakan bahwa halaman ini menggunakan Owl Carousel -->
+  <div id="rekomendasi" class="container">
+    <div class="container-carousel">
+      <div class="owl-carousel owl-theme">
+        <!-- Card 1 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/neo fitnes.jpeg" alt="gambar">
+            <h3>Neo Fitnes</h3>
+            <p>Alamat : Jl. Riau</p>
+            <p>Fasilitas : Gym, Pilates, Body Combat</p>
+            <p>Jadwal : 08:00-16:00</p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/alpha fit.png" alt="gambar">
+            <h3>Alpha Fit</h3>
+            <p>Alamat : Jl. Siak</p>
+            <p>Fasilitas : Gym</p>
+            <p>Jadwal : 08:00-13:00</p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/kardio fitness.png" alt="gambar">
+            <h3>Kardio Fitness</h3>
+            <p>Alamat : Jl. Kampar</p>
+            <p>Fasilitas : Pilates</p>
+            <p>Jadwal : 08:00-10:00</p>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/fast gym pekanbaru.png" alt="gambar">
+            <h3>Fast Gym Pekanbaru</h3>
+            <p>Alamat : Jl. Soekarno</p>
+            <p>Fasilitas : Body Combat</p>
+            <p>Jadwal : 08:00-12:00</p>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/gajah mada sport center.png" alt="gambar">
+            <h3>Gajah Mada Sport Center</h3>
+            <p>Alamat : Jl. Sudirman</p>
+            <p>Fasilitas : Gym, Pilates, Body Combat</p>
+            <p>Jadwal : 08:00-01:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tampilan Map -->
+  <div class="container d-flex flex-column align-items-center w-75">
+    <div class="text-center">
+      <h1 class="headline-map">
+        Maps
+      </h1>
+      <p class="description-map1">"Mau Olahraga yang Seru dan Bermanfaat? Temukan Pilihan Anda di Sini!"</p>
+      <p class="description-map2">Jelajahi berbagai pilihan olahraga yang akan membuat tubuh Anda lebih sehat dan bugar.
+      </p>
+    </div>
+
+    <!-- Wrapper for Map and Overlay Controls -->
+    <div class="container bg-white p-3 rounded shadow-sm">
+      <!-- Map -->
+      <div id="map" class="map"></div>
+
+      <!-- Popup -->
+      <div id="popup" class="ol-popup">
+        <a href="#" id="popup-closer" class="ol-popup-closer">X</a>
+        <div id="popup-content">Popup content goes here</div>
+      </div>
+
+      <!-- Overlay Controls -->
+      <div class="overlay-container mt-3">
+        <label>
+          <input type="checkbox" id="polygon" checked>
+          Polygon Pekanbaru
+        </label>
+        <label>
+          <input type="checkbox" id="point" checked>
+          Titik Persebaran GYM
+        </label>
+        <label>
+          <br>
+          <h5>Info:</h5>
+          <div id="info">&nbsp;</div>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Navbar-->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const currentPath = window.location.pathname.split("/").pop(); // Mendapatkan nama file halaman saat ini
+      const navLinks = document.querySelectorAll(".nav-link"); // Mengambil semua elemen .nav-link
+
+      navLinks.forEach((link) => {
+        // Periksa apakah href dari link sesuai dengan path saat ini
+        if (link.getAttribute("href") === currentPath) {
+          link.classList.add("active"); // Tambahkan kelas 'active'
+        } else {
+          link.classList.remove("active"); // Hapus kelas 'active' dari elemen lainnya
+        }
+      });
+    });
+  </script>
+
+  <!-- Script Rekomendasi -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <script>
+    $(document).ready(function () {
+      $(".owl-carousel").owlCarousel({
+        loop: true, // Carousel continues to loop
+        margin: 10, // Margin between cards
+        nav: true, // Display navigation buttons
+        dots: true, // Display indicator dots
+        responsive: {
+          0: {
+            items: 1 // 1 item for small screens
+          },
+          600: {
+            items: 2 // 2 items for medium screens
+          },
+          1000: {
+            items: 4 // 4 items for large screens (default)
+          }
+        }
+      });
+    });
+  </script>
+
+  <!-- Script Map -->
+  <script>
+    /* Map */
+    const mapElement = document.getElementById('map');
+    mapElement.style.width = '100%';
+    mapElement.style.height = '500px'; // Sesuai dengan kebutuhan Anda
+
+    /* Overlay Container */
+    const overlay = document.querySelector('.overlay-container');
+    console.log(getComputedStyle(overlay));
+  </script>
+
+  <script type="module" src="./main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+<!-- Tampilan Footer -->
+<footer id="footer" class="text-center">
+  <div class="container">
+    <p>&copy; Copyright 2024 - All Rights Reserved - Sport-GIS</p>
+  </div>
+</footer>
+
+</html>

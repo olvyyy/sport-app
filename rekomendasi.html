@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rekomendasi</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f6e3ba;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background-color: #f6e3ba;
+    }
+
+    .navbar-brand {
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar-light .navbar-nav .nav-link {
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+      padding-bottom: 5px;
+    }
+
+    .navbar-nav .nav-link.active {
+      position: relative;
+      color: #000;
+    }
+
+    .navbar-nav .nav-link.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background-color: #a24b4b;
+      width: 100%;
+    }
+
+    /* HALAMAN REKOMENDASI */
+    .headline-rekomendasi {
+      font-family: "Roboto", sans-serif;
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: left;
+      color: #1a1a1a;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      line-height: 1.2;
+      margin: 0;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+      margin-left: 366px;
+    }
+
+    .description-rekomendasi1,
+    .description-rekomendasi2 {
+      text-align: center;
+      font-family: "Arial", sans-serif;
+      font-size: 1.25rem;
+      color: #1a1a1a;
+      max-width: 1300px;
+      margin-top: 5px;
+      margin-bottom: 5px;
+      margin-left: 2  5px;
+    }
+
+    .card {
+      border: 1px solid #ccc;
+      padding: 20px;
+      max-width: 95%;
+      margin: 0 auto;
+      text-align: center;
+      border-radius: 250px;
+    }
+
+    .card:hover {
+      background-color: #8b3c3c;
+      transform: scale(1.05);
+      color: #ffffff;
+    }
+
+    .img-card {
+      padding: 5px;
+      max-width: 80%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 10px;
+    }
+
+    /* Container untuk Owl Carousel */
+    .container-carousel {
+      width: 100%;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    .owl-carousel {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto;
+    }
+
+    .owl-carousel .item {
+      margin: 3px;
+    }
+
+    .owl-carousel .card {
+      margin: 1px;
+      width: 220px;
+      max-width: 300px;
+      text-align: center;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="icon/logo.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+        Sport-GIS</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="rekomendasi.html">Rekomendasi</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="map.html">Map</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Rekomendasi -->
+  <div class="text-center">
+    <h1 class="headline-rekomendasi">
+      Populer Location
+    </h1>
+    <p class="description-rekomendasi1">"Ingin Memulai Olahraga? Kami Memiliki Rekomendasi untuk Anda!"</p>
+    <p class="description-rekomendasi2">Cek rekomendasi olahraga yang cocok untuk segala usia dan tingkat kebugaran</p>
+  </div>
+
+  <!-- Menandakan bahwa halaman ini menggunakan Owl Carousel -->
+  <div id="rekomendasi" class="container">
+    <div class="container-carousel">
+      <div class="owl-carousel owl-theme">
+        <!-- Card 1 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/neo fitnes.jpeg" alt="gambar">
+            <h3>Neo Fitnes</h3>
+            <p>Alamat : Jl. Riau</p>
+            <p>Fasilitas : Gym, Pilates, Body Combat</p>
+            <p>Jadwal : 08:00-16:00</p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/alpha fit.png" alt="gambar">
+            <h3>Alpha Fit</h3>
+            <p>Alamat : Jl. Siak</p>
+            <p>Fasilitas : Gym</p>
+            <p>Jadwal : 08:00-13:00</p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/kardio fitness.png" alt="gambar">
+            <h3>Kardio Fitness</h3>
+            <p>Alamat : Jl. Kampar</p>
+            <p>Fasilitas : Pilates</p>
+            <p>Jadwal : 08:00-10:00</p>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/fast gym pekanbaru.png" alt="gambar">
+            <h3>Fast Gym Pekanbaru</h3>
+            <p>Alamat : Jl. Soekarno</p>
+            <p>Fasilitas : Body Combat</p>
+            <p>Jadwal : 08:00-12:00</p>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="item">
+          <div class="card">
+            <img class="img-card" src="icon/gajah mada sport center.png" alt="gambar">
+            <h3>Gajah Mada Sport Center</h3>
+            <p>Alamat : Jl. Sudirman</p>
+            <p>Fasilitas : Gym, Pilates, Body Combat</p>
+            <p>Jadwal : 08:00-01:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  
+  <script>
+    $(document).ready(function () {
+      $(".owl-carousel").owlCarousel({
+        loop: true,       // Carousel continues to loop
+        margin: 10,       // Margin between cards
+        nav: true,        // Display navigation buttons
+        dots: true,       // Display indicator dots
+        responsive: {
+          0: {
+            items: 1      // 1 item for small screens
+          },
+          600: {
+            items: 2      // 2 items for medium screens
+          },
+          1000: {
+            items: 4      // 4 items for large screens (default)
+          }
+        }
+      });
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

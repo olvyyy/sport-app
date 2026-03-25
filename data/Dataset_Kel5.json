@@ -1,0 +1,482 @@
+[
+    {
+        "No": 1,
+        "Nama Tempat": "SL fit",
+        "Alamat": "Jalan Pemuda, Kompleks Pemuda City Walk, Blok C17, Tampan, Pekanbaru City, Riau 28291",
+        "Titik Koor (X)": 101.415993991254,
+        "Titik Koor (Y)": 0.54301171988096,
+        "Fasilitas ": "gym (personal training), yoga, pilates"
+    },
+    {
+        "No": 2,
+        "Nama Tempat": "Fitbeat Pro",
+        "Alamat": "Jl. Riau No.55, Padang Terubuk, Kec. Senapelan, Kota Pekanbaru, Riau 28155",
+        "Titik Koor (X)": 101.437639765934,
+        "Titik Koor (Y)": 0.535378528989,
+        "Fasilitas ": "yoga, pilates, Body Combat, Body Pump, Muaythai, Spinning, Rush, RPM, Body Balance, Zumba, Functional Training"
+    },
+    {
+        "No": 3,
+        "Nama Tempat": "Prince gym",
+        "Alamat": "Jl. Tuanku Tambusai No.35, Wonorejo, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28125",
+        "Titik Koor (X)": 101.448305115342,
+        "Titik Koor (Y)": 0.510063890368308,
+        "Fasilitas ": "gym, cardio"
+    },
+    {
+        "No": 4,
+        "Nama Tempat": "Gor Badminton Pondok mutiara",
+        "Alamat": "Jl. Pemuda, Tampan, Kec. Payung Sekaki, Kota Pekanbaru, Riau 28291",
+        "Titik Koor (X)": 101.416594332532,
+        "Titik Koor (Y)": 0.547779574395491,
+        "Fasilitas ": "4 lapangan"
+    },
+    {
+        "No": 5,
+        "Nama Tempat": "Sanggar Senam & Nutrition Club BBR STUDIO",
+        "Alamat": "Jl. Sumber Sari No.66, Tj. Rhu, Kec. Lima Puluh, Kota Pekanbaru, Riau 28151",
+        "Titik Koor (X)": 101.461963533733,
+        "Titik Koor (Y)": 0.540135376131064,
+        "Fasilitas ": "yoga, ,aerobic, zumba"
+    },
+    {
+        "No": 6,
+        "Nama Tempat": "Sanggar Senam Delima",
+        "Alamat": "Jl. Delima, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "Titik Koor (X)": 101.405499086506,
+        "Titik Koor (Y)": 0.473238176695817,
+        "Fasilitas ": "Senam , kolam renang ,tempat ngegym khusus wanita, zumba,aerobik,fitness dan kelas tambahan Cardio "
+    },
+    {
+        "No": 7,
+        "Nama Tempat": "Bintang Raga Gym",
+        "Alamat": "Jl. Kaharuddin Nst No.157b, Simpang Tiga, Kec. Bukit Raya, Kota Pekanbaru, Riau 28284",
+        "Titik Koor (X)": 101.452662230685,
+        "Titik Koor (Y)": 0.459498734065426,
+        "Fasilitas ": "gym, aerobic dan zumba"
+    },
+    {
+        "No": 8,
+        "Nama Tempat": "Planet Futsal",
+        "Alamat": "Jl. Kembang Sari, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28266",
+        "Titik Koor (X)": 101.42299,
+        "Titik Koor (Y)": 0.568673398309307,
+        "Fasilitas ": "4 lapangan (3 rumput 1 matras)"
+    },
+    {
+        "No": 9,
+        "Nama Tempat": "Hunter Gym Pekanbaru",
+        "Alamat": "Jl. Manyar Sakti Panam Raya Square No.10B, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.386219209247,
+        "Titik Koor (Y)": 0.465346206026196,
+        "Fasilitas ": "gym"
+    },
+    {
+        "No": 10,
+        "Nama Tempat": "JJ Gym",
+        "Alamat": "Jl. Srikandi Ruko Villa Srikandi No.4, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "Titik Koor (X)": 101.408798274882,
+        "Titik Koor (Y)": 0.498055274426935,
+        "Fasilitas ": "Poundfit, trampolin, cardio, aerobic, cafe, gym"
+    },
+    {
+        "No": 11,
+        "Nama Tempat": "Top Gym",
+        "Alamat": "Jl. Musyawarah, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28291",
+        "Titik Koor (X)": 101.420945341734,
+        "Titik Koor (Y)": 0.512485100990713,
+        "Fasilitas ": "zumba, bodypump, yoga, gym, "
+    },
+    {
+        "No": 12,
+        "Nama Tempat": "DALMY GYM",
+        "Alamat": "Jalan Sekolah Kelurahan Meranti Pandak, Limbungan Baru, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28266",
+        "Titik Koor (X)": 101.444071437356,
+        "Titik Koor (Y)": 0.560798209242296,
+        "Fasilitas ": "gym"
+    },
+    {
+        "No": 13,
+        "Nama Tempat": "Focus Fit",
+        "Alamat": "Jl. Dr. Setia Budhi No.9, Pesisir, Kec. Lima Puluh, Kota Pekanbaru, Riau 28144",
+        "Titik Koor (X)": 101.450207164903,
+        "Titik Koor (Y)": 0.53726277977914,
+        "Fasilitas ": "gym, body pump, body combat, yoga, zumba, pound fit, belly fit dance, wheel yoga, muay thai"
+    },
+    {
+        "No": 14,
+        "Nama Tempat": "Focus Fit",
+        "Alamat": "Jl. Tuanku Tambusai No.55, Wonorejo, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28121",
+        "Titik Koor (X)": 101.446804216221,
+        "Titik Koor (Y)": 0.509580808139454,
+        "Fasilitas ": "gym, body pump, body combat, yoga, vinyasa yoga, gentle yoga, zumba, pound fit, belly fit dance, muay thai, belly dance"
+    },
+    {
+        "No": 15,
+        "Nama Tempat": "Focus Fit",
+        "Alamat": "Komplek meliar bussines center, Jl. HR. Soebrantas No.13, Simpang Baru, Tampan, Pekanbaru City, Riau 28293",
+        "Titik Koor (X)": 101.393381693253,
+        "Titik Koor (Y)": 0.464684862388248,
+        "Fasilitas ": "gym, body pump, body combat, yoga, zumba, pound fit, muay thai, belly dance"
+    },
+    {
+        "No": 16,
+        "Nama Tempat": "Muscle Gym Rumbai",
+        "Alamat": "Jl. Patria Sari No.1b, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28265",
+        "Titik Koor (X)": 101.423125522089,
+        "Titik Koor (Y)": 0.569975515172627,
+        "Fasilitas ": "gym, yoga, zumba, pound fit, aerobic, muay thai"
+    },
+    {
+        "No": 17,
+        "Nama Tempat": "Bobafitcamp Studio",
+        "Alamat": "Jalan pemuda I No.5, Tirtasiak, Payung Sekaki, Pekanbaru City, Riau",
+        "Titik Koor (X)": 101.423007214119,
+        "Titik Koor (Y)": 0.544831561243119,
+        "Fasilitas ": "pound fit, aerobic, yoga, zumba, piloxing"
+    },
+    {
+        "No": 18,
+        "Nama Tempat": "Pure Pilates Studio Pekanbaru",
+        "Alamat": "Jl. Garuda No.46A, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28292",
+        "Titik Koor (X)": 101.424835740731,
+        "Titik Koor (Y)": 0.515961527840493,
+        "Fasilitas ": "pilates"
+    },
+    {
+        "No": 19,
+        "Nama Tempat": "Athome Fit",
+        "Alamat": "Jl. Rajawali No.57, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28122",
+        "Titik Koor (X)": 101.433856935582,
+        "Titik Koor (Y)": 0.511371161925672,
+        "Fasilitas ": "muay thai, props yoga, pound fit, gym, hatha yoga, pilates, yoga wheel, aerial yoga, zumba, trx"
+    },
+    {
+        "No": 20,
+        "Nama Tempat": "Revolution Fitness Club",
+        "Alamat": "Jl. Arifin Ahmad Samping Taj Mahal, Sidomulyo Tim., Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28289",
+        "Titik Koor (X)": 101.420648882662,
+        "Titik Koor (Y)": 0.474232966704099,
+        "Fasilitas ": "belly fit dance, gym, zumba, muay thai, yoga, pound fit"
+    },
+    {
+        "No": 21,
+        "Nama Tempat": "Ay Gym",
+        "Alamat": "Jl. Bukit Barisan, Tengkerang Tim., Kec. Tenayan Raya, Kota Pekanbaru, Riau 28289",
+        "Titik Koor (X)": 101.498233466268,
+        "Titik Koor (Y)": 0.485066019449895,
+        "Fasilitas ": "gym, aerobic, trampolin"
+    },
+    {
+        "No": 22,
+        "Nama Tempat": "Gladiator Sport Gym",
+        "Alamat": "Jl. Kuantan Raya No.6, Sekip, Kec. Lima Puluh, Kota Pekanbaru, Riau 28155",
+        "Titik Koor (X)": 101.457493335582,
+        "Titik Koor (Y)": 0.532131246532779,
+        "Fasilitas ": "gym, zumba, belly fit, trampolin, yoga, muay thai"
+    },
+    {
+        "No": 23,
+        "Nama Tempat": "Amazon Club",
+        "Alamat": "Jl. Harapan Raya, Tengkerang Utara, Kec. Bukit Raya, Kota Pekanbaru, Riau 28126",
+        "Titik Koor (X)": 101.469481866268,
+        "Titik Koor (Y)": 0.500681820049833,
+        "Fasilitas ": "aerobic, zumba, cardio, yoga"
+    },
+    {
+        "No": 24,
+        "Nama Tempat": "Sanggar Senam Kencana Sudirman",
+        "Alamat": "Jl. Jend. Sudirman No.321, Cinta Raja, Kec. Sail, Kota Pekanbaru, Riau 28128",
+        "Titik Koor (X)": 101.451907754627,
+        "Titik Koor (Y)": 0.506428846215876,
+        "Fasilitas ": "aerobic, zumba, calisthenic, yoga, pilates, belly dance, line dance, BL"
+    },
+    {
+        "No": 25,
+        "Nama Tempat": "Neo Fitnes Pekanbaru",
+        "Alamat": "Jl. Riau No.55, Padang Terubuk, Lec. Senapelan, Kota Pekanbaru",
+        "Titik Koor (X)": 101.437794744058,
+        "Titik Koor (Y)": 0.535815627558764,
+        "Fasilitas ": "yoga, pilates, body combat, body pump, muaythai, spinning, rush, rpm, body balance, zumba, functional training"
+    },
+    {
+        "No": 26,
+        "Nama Tempat": "Alpha Fit",
+        "Alamat": "Jl. Soekarno-Hatta No.7, RW.9, Air hitam. Kec.Payung Sekaki, Kota Pekanbaru",
+        "Titik Koor (X)": 101.420027792429,
+        "Titik Koor (Y)": 0.529206950116726,
+        "Fasilitas ": "muaythai, yoga, zumba"
+    },
+    {
+        "No": 27,
+        "Nama Tempat": "Focus Fit",
+        "Alamat": "Jl. Soekarno-Hatta No.7, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru",
+        "Titik Koor (X)": 101.420531925958,
+        "Titik Koor (Y)": 0.524367986237078,
+        "Fasilitas ": "zumba, body combat, body pump, muaythai, yoga"
+    },
+    {
+        "No": 28,
+        "Nama Tempat": "Motion Sports Center",
+        "Alamat": "Jl. Karya Agung, Air hitam, Kec. Payung Sekaki, Kota Pekanbaru",
+        "Titik Koor (X)": 101.407468302605,
+        "Titik Koor (Y)": 0.533461613071838,
+        "Fasilitas ": "lapangan ada 2 (untuk futsal dan badminton), billiard"
+    },
+    {
+        "No": 29,
+        "Nama Tempat": "Grand FocusFit",
+        "Alamat": "Jl. Jend. Ahmad Yani, Tanah datar, Kec. Pekanbaru Kota, Kota Pekanbaru",
+        "Titik Koor (X)": 101.442826341892,
+        "Titik Koor (Y)": 0.521951364032928,
+        "Fasilitas ": "yoga, body combat, body pump, rpm, muaythai"
+    },
+    {
+        "No": 30,
+        "Nama Tempat": "Gajah Mada Sport Center",
+        "Alamat": "Jl. Dr. Setia Budhi No.7, Pesisir, kec. Lima Puluh, Kota Pekanbaru",
+        "Titik Koor (X)": 101.449799791945,
+        "Titik Koor (Y)": 0.537319359059969,
+        "Fasilitas ": "cafe, billiard"
+    },
+    {
+        "No": 31,
+        "Nama Tempat": "Muscle Gym Pekanbaru",
+        "Alamat": "Jl. Rambutan, Kota Pekanbaru",
+        "Titik Koor (X)": 101.427303428938,
+        "Titik Koor (Y)": 0.473953696876136,
+        "Fasilitas ": "studio senam aerobic, zumba, muaythai, gym"
+    },
+    {
+        "No": 32,
+        "Nama Tempat": "Ataya Healty Club, Butik, Club Kebugaran",
+        "Alamat": "Jl. Paus (Jl Arifin Ahmad )No.9, Tangkerang Tengah, Kec. Marpoyan Damai, Kota Pekanbaru",
+        "Titik Koor (X)": 101.436872646598,
+        "Titik Koor (Y)": 0.484969069413633,
+        "Fasilitas ": "pound fit, yoga, zumba, body language"
+    },
+    {
+        "No": 33,
+        "Nama Tempat": "Kardio Fitness",
+        "Alamat": "Jl. Soekarno-Hatta No.81, Sidomulyo Tim.,Kec.Narpoyan Damai, Kota Pekanabru",
+        "Titik Koor (X)": 101.418782045771,
+        "Titik Koor (Y)": 0.477259396237837,
+        "Fasilitas ": "gym, zumba, cafe, musholla"
+    },
+    {
+        "No": 34,
+        "Nama Tempat": "Impact MMA Pekanbaru",
+        "Alamat": "Jl. Soekarno-Hatta No.35, Labuh Baru., Kec. Payung Sekaki, kota Pekanbaru",
+        "Titik Koor (X)": 101.419408830247,
+        "Titik Koor (Y)": 0.51130323749523,
+        "Fasilitas ": "gym, muaythai, mma, bjj, yoga"
+    },
+    {
+        "No": 35,
+        "Nama Tempat": "Fast Gym Pekanbaru",
+        "Alamat": "Jl. Imam Munandar / Harapan Raya, No. 108F & 108G, Kel. Tangkerang, Kec. Tenayan Raya, Kota Pekanbaru",
+        "Titik Koor (X)": 101.494689630247,
+        "Titik Koor (Y)": 0.495764493297759,
+        "Fasilitas ": "gym, zumba, aerobic, yoga, spinning bike, bellyfat dance, aero boxing"
+    },
+    {
+        "No": 36,
+        "Nama Tempat": "Muscle Gym Hangtuah",
+        "Alamat": "Jl. Hangtuah, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru",
+        "Titik Koor (X)": 101.478594406201,
+        "Titik Koor (Y)": 0.526072709349042,
+        "Fasilitas ": "zumba, aerobic, gym"
+    },
+    {
+        "No": 37,
+        "Nama Tempat": "Elang Futsal Rumbai",
+        "Alamat": "HC7J+465, Umban Sari, Rumbai, Pekanbaru City, Riau 28266",
+        "Titik Koor (X)": 101.430656878996,
+        "Titik Koor (Y)": 0.562853508764592,
+        "Fasilitas ": "Futsal"
+    },
+    {
+        "No": 38,
+        "Nama Tempat": "Arra Futsal ",
+        "Alamat": "Jl. Utama No.48, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru, Riau 28111",
+        "Titik Koor (X)": 101.476874161797,
+        "Titik Koor (Y)": 0.520498554621782,
+        "Fasilitas ": "Futsal"
+    },
+    {
+        "No": 39,
+        "Nama Tempat": "Arras Futsal",
+        "Alamat": "Jl. Hangtuah No.131, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru, Riau 28112",
+        "Titik Koor (X)": 101.472418314091,
+        "Titik Koor (Y)": 0.52388523416092,
+        "Fasilitas ": "Futsal, Renang"
+    },
+    {
+        "No": 40,
+        "Nama Tempat": "Lapangan TMC",
+        "Alamat": "Jl. Satria, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru, Riau 28151",
+        "Titik Koor (X)": 101.472641370574,
+        "Titik Koor (Y)": 0.533139688153551,
+        "Fasilitas ": "Football"
+    },
+    {
+        "No": 41,
+        "Nama Tempat": "Lapangan Sepak Bola Lily",
+        "Alamat": "Jl. Lily, Kedungsari, Kec. Sukajadi, Kota Pekanbaru, Riau 28156",
+        "Titik Koor (X)": 101.433125585123,
+        "Titik Koor (Y)": 0.527896364560145,
+        "Fasilitas ": "Joging, Football"
+    },
+    {
+        "No": 42,
+        "Nama Tempat": "RIT Fitness Suplement & Gym",
+        "Alamat": "Jl. Tamtama, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28291",
+        "Titik Koor (X)": 101.427277167805,
+        "Titik Koor (Y)": 0.526965667113356,
+        "Fasilitas ": "Gym"
+    },
+    {
+        "No": 43,
+        "Nama Tempat": "Sun 21 Waterpark & Fitness Center",
+        "Alamat": "Jl. Lili II No.65, Labuh Baru Tim., Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28258",
+        "Titik Koor (X)": 101.427352284414,
+        "Titik Koor (Y)": 0.527053709367539,
+        "Fasilitas ": "Renang, Gym"
+    },
+    {
+        "No": 44,
+        "Nama Tempat": "Lapangan Pancasila",
+        "Alamat": "Jl. Dr. Sutomo No.65, Suka Mulia, Kec. Sail, Kota Pekanbaru, Riau 28156",
+        "Titik Koor (X)": 101.458168475099,
+        "Titik Koor (Y)": 0.523788699147478,
+        "Fasilitas ": "Football, Basket, Voley"
+    },
+    {
+        "No": 45,
+        "Nama Tempat": "Tropikana Waterpark Pekanbaru",
+        "Alamat": "FC66+W2G, Jl. HR. Soebrantas, Sidomulyo Bar., Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.410553969171,
+        "Titik Koor (Y)": 0.462949849723531,
+        "Fasilitas ": "Renang"
+    },
+    {
+        "No": 46,
+        "Nama Tempat": "Malay Futsal",
+        "Alamat": "Jl. Melur Ujung No.45, Sidomulyo Bar., Kec. Tampan, Kota Pekanbaru, Riau 28294",
+        "Titik Koor (X)": 101.41242935018,
+        "Titik Koor (Y)": 0.454703525691485,
+        "Fasilitas ": "Futsal"
+    },
+    {
+        "No": 47,
+        "Nama Tempat": "RIAU FANTASI, Labersa Water Park & Theme Park",
+        "Alamat": "Jl. Labersa, Simpang Tiga, Kec. Siak Hulu, Kabupaten Kampar, Riau 28284",
+        "Titik Koor (X)": 101.478185721799,
+        "Titik Koor (Y)": 0.448022363875353,
+        "Fasilitas ": "Renang"
+    },
+    {
+        "No": 48,
+        "Nama Tempat": "Taman Olah Raga PCR Rumbai",
+        "Alamat": "Jl. Yos Sudarso, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28266",
+        "Titik Koor (X)": 101.428856705657,
+        "Titik Koor (Y)": 0.5700635705167,
+        "Fasilitas ": "Volley, Football"
+    },
+    {
+        "No": 49,
+        "Nama Tempat": "gelanggang olahraga panam",
+        "Alamat": "Jl. HR. Soebrantas, Simpang Baru, Pekanbaru, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.386371530264,
+        "Titik Koor (Y)": 0.468386962888097,
+        "Fasilitas ": "Badminton, futsal"
+    },
+    {
+        "No": 50,
+        "Nama Tempat": "focus fit panam",
+        "Alamat": "Komplek meliar bussines center, Jl. HR. Soebrantas No.13, Simpang Baru, Tampan, Pekanbaru City, Riau 28293",
+        "Titik Koor (X)": 101.393451430264,
+        "Titik Koor (Y)": 0.467114863368969,
+        "Fasilitas ": "gym"
+    },
+    {
+        "No": 51,
+        "Nama Tempat": "Mini Stadium UNRI",
+        "Alamat": "Kampus Bina Widya, Jl. HR. Soebrantas Panam No.Km 12,5, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.387424630264,
+        "Titik Koor (Y)": 0.47712199310587,
+        "Fasilitas ": "lapangan, basket"
+    },
+    {
+        "No": 52,
+        "Nama Tempat": "Muscle Gym Panam",
+        "Alamat": "Jl. HR. Soebrantas, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.372955575763,
+        "Titik Koor (Y)": 0.466404907888049,
+        "Fasilitas ": "gym"
+    },
+    {
+        "No": 53,
+        "Nama Tempat": "OB Fitness & Health",
+        "Alamat": "SKA Mall, Jl. Soekarno - Hatta No.15 Lantai 3, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28812",
+        "Titik Koor (X)": 101.418135196869,
+        "Titik Koor (Y)": 0.501341136519601,
+        "Fasilitas ": "gym"
+    },
+    {
+        "No": 54,
+        "Nama Tempat": "Zoom Futsal Panam",
+        "Alamat": "Jl. Kutilang Sakti, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.390872928783,
+        "Titik Koor (Y)": 0.465230441164183,
+        "Fasilitas ": "futsal"
+    },
+    {
+        "No": 55,
+        "Nama Tempat": "GOR Badminton Panam Jaya",
+        "Alamat": "Jl. Tuah Karya No.345, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.369838755767,
+        "Titik Koor (Y)": 0.462936456371509,
+        "Fasilitas ": "badminton"
+    },
+    {
+        "No": 56,
+        "Nama Tempat": "Gazpool Billiard & Cafe",
+        "Alamat": "Belakang Lavaz Kopi, Jl. HR. Soebrantas, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.392283161159,
+        "Titik Koor (Y)": 0.464576075228768,
+        "Fasilitas ": "cafe, billiard"
+    },
+    {
+        "No": 57,
+        "Nama Tempat": "Alfa Camp",
+        "Alamat": "Jl. Kuda Laut No.25, Sukajadi, Kec. Sukajadi, Kota Pekanbaru, Riau 28156",
+        "Titik Koor (X)": 101.439064524928,
+        "Titik Koor (Y)": 0.519552239860503,
+        "Fasilitas ": "boxing, muay thai, bjj"
+    },
+    {
+        "No": 58,
+        "Nama Tempat": "Hall kabeta Pekanbaru",
+        "Alamat": "Jl. Amal Mulia No.15, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28292",
+        "Titik Koor (X)": 101.424579245913,
+        "Titik Koor (Y)": 0.505199836765711,
+        "Fasilitas ": "badminton"
+    },
+    {
+        "No": 59,
+        "Nama Tempat": "Panglima Futsal",
+        "Alamat": "F9FV+76G, JL Kutilang Sakti, Panam, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "Titik Koor (X)": 101.393033954762,
+        "Titik Koor (Y)": 0.473289554484543,
+        "Fasilitas ": "futsal"
+    },
+    {
+        "No": 60,
+        "Nama Tempat": "Master Gym",
+        "Alamat": "Jalan hr subrantas km12 panam, Kel tuah karya, Kec tampan, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik Koor (X)": 101.376379653878,
+        "Titik Koor (Y)": 0.464325255712308,
+        "Fasilitas ": "gym"
+    }
+]

@@ -1,0 +1,1145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 0,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.415993991254, 0.54301171988095998]
+      },
+      "properties": {
+        "FID": 0,
+        "No": 1,
+        "Nama_Tempa": "SL fit",
+        "Alamat": "Jalan Pemuda, Kompleks Pemuda City Walk, Blok C17, Tampan, Pekanbaru City, Riau 28291",
+        "Titik_Koor": 101.415994,
+        "Titik_Ko_1": 0.54301200000000005,
+        "Fasilitas": "gym (personal training), yoga, pilates",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.43763976593399, 0.53537852898899996]
+      },
+      "properties": {
+        "FID": 1,
+        "No": 2,
+        "Nama_Tempa": "Fitbeat Pro",
+        "Alamat": "Jl. Riau No.55, Padang Terubuk, Kec. Senapelan, Kota Pekanbaru, Riau 28155",
+        "Titik_Koor": 101.43764,
+        "Titik_Ko_1": 0.53537900000000005,
+        "Fasilitas": "yoga, pilates, Body Combat, Body Pump, Muaythai, Spinning, Rush, RPM, Body Balance, Zumba, Functional Training",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.448305115342, 0.51006389036830801]
+      },
+      "properties": {
+        "FID": 2,
+        "No": 3,
+        "Nama_Tempa": "Prince gym",
+        "Alamat": "Jl. Tuanku Tambusai No.35, Wonorejo, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28125",
+        "Titik_Koor": 101.448305,
+        "Titik_Ko_1": 0.51006399999999996,
+        "Fasilitas": "gym, cardio",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.416594332532, 0.54777957439549096]
+      },
+      "properties": {
+        "FID": 3,
+        "No": 4,
+        "Nama_Tempa": "Gor Badminton Pondok mutiara",
+        "Alamat": "Jl. Pemuda, Tampan, Kec. Payung Sekaki, Kota Pekanbaru, Riau 28291",
+        "Titik_Koor": 101.416594,
+        "Titik_Ko_1": 0.54778000000000004,
+        "Fasilitas": "4 Lapangan",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.461963533733, 0.54013537613106399]
+      },
+      "properties": {
+        "FID": 4,
+        "No": 5,
+        "Nama_Tempa": "Sanggar Senam & Nutrition Club BBR STUDIO",
+        "Alamat": "Jl. Sumber Sari No.66, Tj. Rhu, Kec. Lima Puluh, Kota Pekanbaru, Riau 28151",
+        "Titik_Koor": 101.46196399999999,
+        "Titik_Ko_1": 0.54013500000000003,
+        "Fasilitas": "yoga, ,aerobic, zumba",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.405499086506, 0.47323817669581703]
+      },
+      "properties": {
+        "FID": 5,
+        "No": 6,
+        "Nama_Tempa": "Sanggar Senam Delima",
+        "Alamat": "Jl. Delima, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "Titik_Koor": 101.40549900000001,
+        "Titik_Ko_1": 0.47323799999999999,
+        "Fasilitas": "Senam , kolam renang ,tempat ngegym khusus wanita, zumba,aerobik,fitness dan kelas tambahan Cardio",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.45266223068499, 0.45949873406542602]
+      },
+      "properties": {
+        "FID": 6,
+        "No": 7,
+        "Nama_Tempa": "Bintang Raga Gym",
+        "Alamat": "Jl. Kaharuddin Nst No.157b, Simpang Tiga, Kec. Bukit Raya, Kota Pekanbaru, Riau 28284",
+        "Titik_Koor": 101.452662,
+        "Titik_Ko_1": 0.45949899999999999,
+        "Fasilitas": "gym, aerobic dan zumba",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.42299, 0.56867339830930697]
+      },
+      "properties": {
+        "FID": 7,
+        "No": 8,
+        "Nama_Tempa": "Planet Futsal",
+        "Alamat": "Jl. Kembang Sari, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28266",
+        "Titik_Koor": 101.42299,
+        "Titik_Ko_1": 0.56867299999999998,
+        "Fasilitas": "4 lapangan (3 rumput 1 matras)",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.386219209247, 0.46534620602619597]
+      },
+      "properties": {
+        "FID": 8,
+        "No": 9,
+        "Nama_Tempa": "Hunter Gym Pekanbaru",
+        "Alamat": "Jl. Manyar Sakti Panam Raya Square No.10B, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.386219,
+        "Titik_Ko_1": 0.46534599999999998,
+        "Fasilitas": "gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.408798274882, 0.49805527442693498]
+      },
+      "properties": {
+        "FID": 9,
+        "No": 10,
+        "Nama_Tempa": "JJ Gym",
+        "Alamat": "Jl. Srikandi Ruko Villa Srikandi No.4, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "Titik_Koor": 101.408798,
+        "Titik_Ko_1": 0.49805500000000003,
+        "Fasilitas": "Poundfit, trampolin, cardio, aerobic, cafe, gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.420945341734, 0.51248510099071298]
+      },
+      "properties": {
+        "FID": 10,
+        "No": 11,
+        "Nama_Tempa": "Top Gym",
+        "Alamat": "Jl. Musyawarah, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28291",
+        "Titik_Koor": 101.420945,
+        "Titik_Ko_1": 0.51248499999999997,
+        "Fasilitas": "zumba, bodypump, yoga, gym,",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.444071437356, 0.56079820924229595]
+      },
+      "properties": {
+        "FID": 11,
+        "No": 12,
+        "Nama_Tempa": "DALMY GYM",
+        "Alamat": "Jalan Sekolah Kelurahan Meranti Pandak, Limbungan Baru, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28266",
+        "Titik_Koor": 101.44407099999999,
+        "Titik_Ko_1": 0.56079800000000002,
+        "Fasilitas": "gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.45020716490301, 0.53726277977914005]
+      },
+      "properties": {
+        "FID": 12,
+        "No": 13,
+        "Nama_Tempa": "Focus Fit",
+        "Alamat": "Jl. Dr. Setia Budhi No.9, Pesisir, Kec. Lima Puluh, Kota Pekanbaru, Riau 28144",
+        "Titik_Koor": 101.45020700000001,
+        "Titik_Ko_1": 0.53726300000000005,
+        "Fasilitas": "gym, body pump, body combat, yoga, zumba, pound fit, belly fit dance, wheel yoga, muay thai",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.446804216221, 0.50958080813945394]
+      },
+      "properties": {
+        "FID": 13,
+        "No": 14,
+        "Nama_Tempa": "Focus Fit",
+        "Alamat": "Jl. Tuanku Tambusai No.55, Wonorejo, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28121",
+        "Titik_Koor": 101.446804,
+        "Titik_Ko_1": 0.50958099999999995,
+        "Fasilitas": "gym, body pump, body combat, yoga, vinyasa yoga, gentle yoga, zumba, pound fit, belly fit dance, muay thai, belly dance",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.393381693253, 0.46468486238824802]
+      },
+      "properties": {
+        "FID": 14,
+        "No": 15,
+        "Nama_Tempa": "Focus Fit",
+        "Alamat": "Komplek meliar bussines center, Jl. HR. Soebrantas No.13, Simpang Baru, Tampan, Pekanbaru City, Riau 28293",
+        "Titik_Koor": 101.393382,
+        "Titik_Ko_1": 0.46468500000000001,
+        "Fasilitas": "gym, body pump, body combat, yoga, zumba, pound fit, muay thai, belly dance",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.42312552208899, 0.56997551517262701]
+      },
+      "properties": {
+        "FID": 15,
+        "No": 16,
+        "Nama_Tempa": "Muscle Gym Rumbai",
+        "Alamat": "Jl. Patria Sari No.1b, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28265",
+        "Titik_Koor": 101.423126,
+        "Titik_Ko_1": 0.56997600000000004,
+        "Fasilitas": "gym, yoga, zumba, pound fit, aerobic, muay thai",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.423007214119, 0.54483156124311904]
+      },
+      "properties": {
+        "FID": 16,
+        "No": 17,
+        "Nama_Tempa": "Bobafitcamp Studio",
+        "Alamat": "Jalan pemuda I No.5, Tirtasiak, Payung Sekaki, Pekanbaru City, Riau",
+        "Titik_Koor": 101.423007,
+        "Titik_Ko_1": 0.54483199999999998,
+        "Fasilitas": "pound fit, aerobic, yoga, zumba, piloxing",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.424835740731, 0.51596152784049298]
+      },
+      "properties": {
+        "FID": 17,
+        "No": 18,
+        "Nama_Tempa": "Pure Pilates Studio Pekanbaru",
+        "Alamat": "Jl. Garuda No.46A, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28292",
+        "Titik_Koor": 101.424836,
+        "Titik_Ko_1": 0.51596200000000003,
+        "Fasilitas": "pilates",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.433856935582, 0.511371161925672]
+      },
+      "properties": {
+        "FID": 18,
+        "No": 19,
+        "Nama_Tempa": "Athome Fit",
+        "Alamat": "Jl. Rajawali No.57, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28122",
+        "Titik_Koor": 101.433857,
+        "Titik_Ko_1": 0.51137100000000002,
+        "Fasilitas": "muay thai, props yoga, pound fit, gym, hatha yoga, pilates, yoga wheel, aerial yoga, zumba, trx",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.42064888266199, 0.47423296670409898]
+      },
+      "properties": {
+        "FID": 19,
+        "No": 20,
+        "Nama_Tempa": "Revolution Fitness Club",
+        "Alamat": "Jl. Arifin Ahmad Samping Taj Mahal, Sidomulyo Tim., Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28289",
+        "Titik_Koor": 101.420649,
+        "Titik_Ko_1": 0.47423300000000002,
+        "Fasilitas": "belly fit dance, gym, zumba, muay thai, yoga, pound fit",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.498233466268, 0.48506601944989503]
+      },
+      "properties": {
+        "FID": 20,
+        "No": 21,
+        "Nama_Tempa": "Ay Gym",
+        "Alamat": "Jl. Bukit Barisan, Tengkerang Tim., Kec. Tenayan Raya, Kota Pekanbaru, Riau 28289",
+        "Titik_Koor": 101.498233,
+        "Titik_Ko_1": 0.485066,
+        "Fasilitas": "gym, aerobic, trampolin",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.457493335582, 0.53213124653277899]
+      },
+      "properties": {
+        "FID": 21,
+        "No": 22,
+        "Nama_Tempa": "Gladiator Sport Gym",
+        "Alamat": "Jl. Kuantan Raya No.6, Sekip, Kec. Lima Puluh, Kota Pekanbaru, Riau 28155",
+        "Titik_Koor": 101.457493,
+        "Titik_Ko_1": 0.53213100000000002,
+        "Fasilitas": "gym, zumba, belly fit, trampolin, yoga, muay thai",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.469481866268, 0.50068182004983297]
+      },
+      "properties": {
+        "FID": 22,
+        "No": 23,
+        "Nama_Tempa": "Amazon Club",
+        "Alamat": "Jl. Harapan Raya, Tengkerang Utara, Kec. Bukit Raya, Kota Pekanbaru, Riau 28126",
+        "Titik_Koor": 101.469482,
+        "Titik_Ko_1": 0.50068199999999996,
+        "Fasilitas": "aerobic, zumba, cardio, yoga",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.451907754627, 0.50642884621587603]
+      },
+      "properties": {
+        "FID": 23,
+        "No": 24,
+        "Nama_Tempa": "Sanggar Senam Kencana Sudirman",
+        "Alamat": "Jl. Jend. Sudirman No.321, Cinta Raja, Kec. Sail, Kota Pekanbaru, Riau 28128",
+        "Titik_Koor": 101.451908,
+        "Titik_Ko_1": 0.50642900000000002,
+        "Fasilitas": "aerobic, zumba, calisthenic, yoga, pilates, belly dance, line dance, BL",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.437794744058, 0.535815627558764]
+      },
+      "properties": {
+        "FID": 24,
+        "No": 25,
+        "Nama_Tempa": "Neo Fitnes Pekanbaru",
+        "Alamat": "Jl. Riau No.55, Padang Terubuk, Lec. Senapelan, Kota Pekanbaru",
+        "Titik_Koor": 101.43779499999999,
+        "Titik_Ko_1": 0.53581599999999996,
+        "Fasilitas": "yoga, pilates, body combat, body pump, muaythai, spinning, rush, rpm, body balance, zumba, functional training",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.420027792429, 0.52920695011672603]
+      },
+      "properties": {
+        "FID": 25,
+        "No": 26,
+        "Nama_Tempa": "Alpha Fit",
+        "Alamat": "Jl. Soekarno-Hatta No.7, RW.9, Air hitam. Kec.Payung Sekaki, Kota Pekanbaru",
+        "Titik_Koor": 101.420028,
+        "Titik_Ko_1": 0.52920699999999998,
+        "Fasilitas": "muaythai, yoga, zumba",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.420531925958, 0.52436798623707803]
+      },
+      "properties": {
+        "FID": 26,
+        "No": 27,
+        "Nama_Tempa": "Focus Fit",
+        "Alamat": "Jl. Soekarno-Hatta No.7, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru",
+        "Titik_Koor": 101.42053199999999,
+        "Titik_Ko_1": 0.52436799999999995,
+        "Fasilitas": "zumba, body combat, body pump, muaythai, yoga",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.407468302605, 0.53346161307183804]
+      },
+      "properties": {
+        "FID": 27,
+        "No": 28,
+        "Nama_Tempa": "Motion Sports Center",
+        "Alamat": "Jl. Karya Agung, Air hitam, Kec. Payung Sekaki, Kota Pekanbaru",
+        "Titik_Koor": 101.40746799999999,
+        "Titik_Ko_1": 0.53346199999999999,
+        "Fasilitas": "lapangan ada 2 (untuk futsal dan badminton), billiard",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.442826341892, 0.52195136403292797]
+      },
+      "properties": {
+        "FID": 28,
+        "No": 29,
+        "Nama_Tempa": "Grand FocusFit",
+        "Alamat": "Jl. Jend. Ahmad Yani, Tanah datar, Kec. Pekanbaru Kota, Kota Pekanbaru",
+        "Titik_Koor": 101.442826,
+        "Titik_Ko_1": 0.52195100000000005,
+        "Fasilitas": "yoga, body combat, body pump, rpm, muaythai",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.449799791945, 0.53731935905996897]
+      },
+      "properties": {
+        "FID": 29,
+        "No": 30,
+        "Nama_Tempa": "Gajah Mada Sport Center",
+        "Alamat": "Jl. Dr. Setia Budhi No.7, Pesisir, kec. Lima Puluh, Kota Pekanbaru",
+        "Titik_Koor": 101.4498,
+        "Titik_Ko_1": 0.53731899999999999,
+        "Fasilitas": "cafe, billiard",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.427303428938, 0.47395369687613598]
+      },
+      "properties": {
+        "FID": 30,
+        "No": 31,
+        "Nama_Tempa": "Muscle Gym Pekanbaru",
+        "Alamat": "Jl. Rambutan, Kota Pekanbaru",
+        "Titik_Koor": 101.42730299999999,
+        "Titik_Ko_1": 0.47395399999999999,
+        "Fasilitas": "studio senam aerobic, zumba, muaythai, gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.436872646598, 0.48496906941363299]
+      },
+      "properties": {
+        "FID": 31,
+        "No": 32,
+        "Nama_Tempa": "Ataya Healty Club, Butik, Club Kebugaran",
+        "Alamat": "Jl. Paus (Jl Arifin Ahmad )No.9, Tangkerang Tengah, Kec. Marpoyan Damai, Kota Pekanbaru",
+        "Titik_Koor": 101.43687300000001,
+        "Titik_Ko_1": 0.48496899999999998,
+        "Fasilitas": "pound fit, yoga, zumba, body language",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.418782045771, 0.47725939623783697]
+      },
+      "properties": {
+        "FID": 32,
+        "No": 33,
+        "Nama_Tempa": "Kardio Fitness",
+        "Alamat": "Jl. Soekarno-Hatta No.81, Sidomulyo Tim.,Kec.Narpoyan Damai, Kota Pekanabru",
+        "Titik_Koor": 101.41878199999999,
+        "Titik_Ko_1": 0.47725899999999999,
+        "Fasilitas": "gym, zumba, cafe, musholla",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.41940883024699, 0.51130323749522999]
+      },
+      "properties": {
+        "FID": 33,
+        "No": 34,
+        "Nama_Tempa": "Impact MMA Pekanbaru",
+        "Alamat": "Jl. Soekarno-Hatta No.35, Labuh Baru., Kec. Payung Sekaki, kota Pekanbaru",
+        "Titik_Koor": 101.419409,
+        "Titik_Ko_1": 0.51130299999999995,
+        "Fasilitas": "gym, muaythai, mma, bjj, yoga",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.494689630247, 0.49576449329775901]
+      },
+      "properties": {
+        "FID": 34,
+        "No": 35,
+        "Nama_Tempa": "Fast Gym Pekanbaru",
+        "Alamat": "Jl. Imam Munandar / Harapan Raya, No. 108F & 108G, Kel. Tangkerang, Kec. Tenayan Raya, Kota Pekanbaru",
+        "Titik_Koor": 101.49469000000001,
+        "Titik_Ko_1": 0.49576399999999998,
+        "Fasilitas": "gym, zumba, aerobic, yoga, spinning bike, bellyfat dance, aero boxing",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.478594406201, 0.52607270934904204]
+      },
+      "properties": {
+        "FID": 35,
+        "No": 36,
+        "Nama_Tempa": "Muscle Gym Hangtuah",
+        "Alamat": "Jl. Hangtuah, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru",
+        "Titik_Koor": 101.478594,
+        "Titik_Ko_1": 0.52607300000000001,
+        "Fasilitas": "zumba, aerobic, gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.430656878996, 0.56285350876459195]
+      },
+      "properties": {
+        "FID": 36,
+        "No": 37,
+        "Nama_Tempa": "Elang Futsal Rumbai",
+        "Alamat": "HC7J+465, Umban Sari, Rumbai, Pekanbaru City, Riau 28266",
+        "Titik_Koor": 101.430657,
+        "Titik_Ko_1": 0.56285399999999997,
+        "Fasilitas": "Futsal",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.476874161797, 0.52049855462178196]
+      },
+      "properties": {
+        "FID": 37,
+        "No": 38,
+        "Nama_Tempa": "Arra Futsal",
+        "Alamat": "Jl. Utama No.48, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru, Riau 28111",
+        "Titik_Koor": 101.476874,
+        "Titik_Ko_1": 0.52049900000000004,
+        "Fasilitas": "Futsal",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.472418314091, 0.52388523416092003]
+      },
+      "properties": {
+        "FID": 38,
+        "No": 39,
+        "Nama_Tempa": "Arras Futsal",
+        "Alamat": "Jl. Hangtuah No.131, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru, Riau 28112",
+        "Titik_Koor": 101.472418,
+        "Titik_Ko_1": 0.52388500000000005,
+        "Fasilitas": "Futsal, Renang",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.472641370574, 0.53313968815355095]
+      },
+      "properties": {
+        "FID": 39,
+        "No": 40,
+        "Nama_Tempa": "Lapangan TMC",
+        "Alamat": "Jl. Satria, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru, Riau 28151",
+        "Titik_Koor": 101.472641,
+        "Titik_Ko_1": 0.53313999999999995,
+        "Fasilitas": "Football",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.43312558512299, 0.52789636456014499]
+      },
+      "properties": {
+        "FID": 40,
+        "No": 41,
+        "Nama_Tempa": "Lapangan Sepak Bola Lily",
+        "Alamat": "Jl. Lily, Kedungsari, Kec. Sukajadi, Kota Pekanbaru, Riau 28156",
+        "Titik_Koor": 101.433126,
+        "Titik_Ko_1": 0.52789600000000003,
+        "Fasilitas": "Joging, Football",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.427277167805, 0.52696566711335602]
+      },
+      "properties": {
+        "FID": 41,
+        "No": 42,
+        "Nama_Tempa": "RIT Fitness Suplement & Gym",
+        "Alamat": "Jl. Tamtama, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28291",
+        "Titik_Koor": 101.427277,
+        "Titik_Ko_1": 0.52696600000000005,
+        "Fasilitas": "Gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.427352284414, 0.52705370936753904]
+      },
+      "properties": {
+        "FID": 42,
+        "No": 43,
+        "Nama_Tempa": "Sun 21 Waterpark & Fitness Center",
+        "Alamat": "Jl. Lili II No.65, Labuh Baru Tim., Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28258",
+        "Titik_Koor": 101.427352,
+        "Titik_Ko_1": 0.52705400000000002,
+        "Fasilitas": "Renang, Gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.458168475099, 0.52378869914747805]
+      },
+      "properties": {
+        "FID": 43,
+        "No": 44,
+        "Nama_Tempa": "Lapangan Pancasila",
+        "Alamat": "Jl. Dr. Sutomo No.65, Suka Mulia, Kec. Sail, Kota Pekanbaru, Riau 28156",
+        "Titik_Koor": 101.458168,
+        "Titik_Ko_1": 0.52378899999999995,
+        "Fasilitas": "Football, Basket, Voley",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.410553969171, 0.46294984972353098]
+      },
+      "properties": {
+        "FID": 44,
+        "No": 45,
+        "Nama_Tempa": "Tropikana Waterpark Pekanbaru",
+        "Alamat": "FC66+W2G, Jl. HR. Soebrantas, Sidomulyo Bar., Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.410554,
+        "Titik_Ko_1": 0.46294999999999997,
+        "Fasilitas": "Renang",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.41242935018001, 0.45470352569148498]
+      },
+      "properties": {
+        "FID": 45,
+        "No": 46,
+        "Nama_Tempa": "Malay Futsal",
+        "Alamat": "Jl. Melur Ujung No.45, Sidomulyo Bar., Kec. Tampan, Kota Pekanbaru, Riau 28294",
+        "Titik_Koor": 101.412429,
+        "Titik_Ko_1": 0.454704,
+        "Fasilitas": "Futsal",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.47818572179899, 0.44802236387535299]
+      },
+      "properties": {
+        "FID": 46,
+        "No": 47,
+        "Nama_Tempa": "RIAU FANTASI, Labersa Water Park & Theme Park",
+        "Alamat": "Jl. Labersa, Simpang Tiga, Kec. Siak Hulu, Kabupaten Kampar, Riau 28284",
+        "Titik_Koor": 101.47818599999999,
+        "Titik_Ko_1": 0.44802199999999998,
+        "Fasilitas": "Renang",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.428856705657, 0.57006357051669998]
+      },
+      "properties": {
+        "FID": 47,
+        "No": 48,
+        "Nama_Tempa": "Taman Olah Raga PCR Rumbai",
+        "Alamat": "Jl. Yos Sudarso, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28266",
+        "Titik_Koor": 101.42885699999999,
+        "Titik_Ko_1": 0.57006400000000002,
+        "Fasilitas": "Volley, Football",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.386371530264, 0.468386962888097]
+      },
+      "properties": {
+        "FID": 48,
+        "No": 49,
+        "Nama_Tempa": "gelanggang olahraga panam",
+        "Alamat": "Jl. HR. Soebrantas, Simpang Baru, Pekanbaru, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.38637199999999,
+        "Titik_Ko_1": 0.468387,
+        "Fasilitas": "Badminton, futsal",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.39345143026399, 0.46711486336896901]
+      },
+      "properties": {
+        "FID": 49,
+        "No": 50,
+        "Nama_Tempa": "focus fit panam",
+        "Alamat": "Komplek meliar bussines center, Jl. HR. Soebrantas No.13, Simpang Baru, Tampan, Pekanbaru City, Riau 28293",
+        "Titik_Koor": 101.393451,
+        "Titik_Ko_1": 0.467115,
+        "Fasilitas": "gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.38742463026399, 0.47712199310587]
+      },
+      "properties": {
+        "FID": 50,
+        "No": 51,
+        "Nama_Tempa": "Mini Stadium UNRI",
+        "Alamat": "Kampus Bina Widya, Jl. HR. Soebrantas Panam No.Km 12,5, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.38742499999999,
+        "Titik_Ko_1": 0.47712199999999999,
+        "Fasilitas": "lapangan, basket",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.372955575763, 0.466404907888049]
+      },
+      "properties": {
+        "FID": 51,
+        "No": 52,
+        "Nama_Tempa": "Muscle Gym Panam",
+        "Alamat": "Jl. HR. Soebrantas, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.372956,
+        "Titik_Ko_1": 0.46640500000000001,
+        "Fasilitas": "gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.418135196869, 0.50134113651960099]
+      },
+      "properties": {
+        "FID": 52,
+        "No": 53,
+        "Nama_Tempa": "OB Fitness & Health",
+        "Alamat": "SKA Mall, Jl. Soekarno - Hatta No.15 Lantai 3, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28812",
+        "Titik_Koor": 101.41813500000001,
+        "Titik_Ko_1": 0.50134100000000004,
+        "Fasilitas": "gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.390872928783, 0.465230441164183]
+      },
+      "properties": {
+        "FID": 53,
+        "No": 54,
+        "Nama_Tempa": "Zoom Futsal Panam",
+        "Alamat": "Jl. Kutilang Sakti, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.390873,
+        "Titik_Ko_1": 0.46522999999999998,
+        "Fasilitas": "futsal",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 54,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.36983875576701, 0.46293645637150899]
+      },
+      "properties": {
+        "FID": 54,
+        "No": 55,
+        "Nama_Tempa": "GOR Badminton Panam Jaya",
+        "Alamat": "Jl. Tuah Karya No.345, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.369839,
+        "Titik_Ko_1": 0.46293600000000001,
+        "Fasilitas": "badminton",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.392283161159, 0.46457607522876798]
+      },
+      "properties": {
+        "FID": 55,
+        "No": 56,
+        "Nama_Tempa": "Gazpool Billiard & Cafe",
+        "Alamat": "Belakang Lavaz Kopi, Jl. HR. Soebrantas, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.39228300000001,
+        "Titik_Ko_1": 0.46457599999999999,
+        "Fasilitas": "cafe, billiard",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.439064524928, 0.51955223986050303]
+      },
+      "properties": {
+        "FID": 56,
+        "No": 57,
+        "Nama_Tempa": "Alfa Camp",
+        "Alamat": "Jl. Kuda Laut No.25, Sukajadi, Kec. Sukajadi, Kota Pekanbaru, Riau 28156",
+        "Titik_Koor": 101.439065,
+        "Titik_Ko_1": 0.51955200000000001,
+        "Fasilitas": "boxing, muay thai, bjj",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 57,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.42457924591299, 0.50519983676571101]
+      },
+      "properties": {
+        "FID": 57,
+        "No": 58,
+        "Nama_Tempa": "Hall kabeta Pekanbaru",
+        "Alamat": "Jl. Amal Mulia No.15, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28292",
+        "Titik_Koor": 101.42457899999999,
+        "Titik_Ko_1": 0.50519999999999998,
+        "Fasilitas": "badminton",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 58,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.393033954762, 0.47328955448454302]
+      },
+      "properties": {
+        "FID": 58,
+        "No": 59,
+        "Nama_Tempa": "Panglima Futsal",
+        "Alamat": "F9FV+76G, JL Kutilang Sakti, Panam, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "Titik_Koor": 101.393034,
+        "Titik_Ko_1": 0.47328999999999999,
+        "Fasilitas": "futsal",
+        "Open": "07:00",
+        "Close": "18.00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [101.376379653878, 0.46432525571230798]
+      },
+      "properties": {
+        "FID": 59,
+        "No": 60,
+        "Nama_Tempa": "Master Gym",
+        "Alamat": "Jalan hr subrantas km12 panam, Kel tuah karya, Kec tampan, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "Titik_Koor": 101.37638,
+        "Titik_Ko_1": 0.46432499999999999,
+        "Fasilitas": "gym",
+        "Open": "10:00",
+        "Close": "21.00"
+      }
+    }
+  ]
+}
